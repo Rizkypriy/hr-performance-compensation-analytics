@@ -9,7 +9,7 @@ Workforce data preparation, compensation benchmarking, and performance analysis 
 
 ## 🔗 Project Links & Quick Access
 
-* 📊 **Interactive Tableau Dashboard (HR Performance Dashboard):** [https://public.tableau.com/views/HR_Performance_Data_Visualization/HR-PerformanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link](https://public.tableau.com/views/HR_Performance_Data_Visualization/HR-PerformanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+* 📊 **Interactive Tableau Dashboard (HR Performance Dashboard):** [`Interactive Dashboard Tableau`](https://public.tableau.com/views/HR_Performance_Data_Visualization/HR-PerformanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 * 📂 **Cleaned Employee Dataset:** [`data/employee_cleaned_data.xlsx`](./data/employee_cleaned_data.xlsx)
 * 📊 **Visualization Preparation Dataset:** [`data/HR_Performance_Data_Visualization.xlsx`](./data/HR_Performance_Data_Visualization.xlsx)
 * 📄 **Project Report:** [`reports/HR_Performance_Compensation_Analytics_Report.docx`](./reports/HR_Performance_Compensation_Analytics_Report.docx)
