@@ -130,5 +130,4 @@ hr-performance-compensation-analytics/
 │   └── HR_Performance_Data_Visualization.xlsx
 ├── reports/
 │   └── HR_Performance_Compensation_Analytics_Report.docx
-├── .gitignore
 └── README.md
