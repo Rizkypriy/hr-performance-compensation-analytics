@@ -129,5 +129,5 @@ hr-performance-compensation-analytics/
 │   ├── employee_cleaned_data.xlsx
 │   └── HR_Performance_Data_Visualization.xlsx
 ├── reports/
-│   └── HR_Performance_Compensation_Analytics_Report.docx
+│   └── HR_Performance_Compensation_Analytics_Report.pdf
 └── README.md
